@@ -1,0 +1,16 @@
+{
+  "name": "web-search-engine-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Custom Node.js web crawler and BM25 local search index",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
